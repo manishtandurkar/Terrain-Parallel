@@ -1,0 +1,6 @@
+rows=2048
+cols=2048
+cellsize=30.00
+nodata=-9999.0
+min_elev=1.00
+max_elev=1736.79

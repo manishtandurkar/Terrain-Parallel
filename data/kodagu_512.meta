@@ -1,0 +1,6 @@
+rows=512
+cols=512
+cellsize=30.00
+nodata=-9999.0
+min_elev=87.50
+max_elev=990.65

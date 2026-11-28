@@ -1,0 +1,2 @@
+-Icommon
+-std=c11
